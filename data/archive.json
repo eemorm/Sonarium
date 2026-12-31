@@ -1,0 +1,1693 @@
+{
+  "sources": [
+    {
+      "id": "lim-bio",
+      "title": "Yunchan Lim · 2022 Gold Medalist",
+      "url": "https://cliburn.org/competitions/relive-past-competitions/2022-cliburn-competition/2022-competition-competitors/yunchan-lim",
+      "publisher": "The Cliburn",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "cliburn-schedule",
+      "title": "2022 Competition Schedule",
+      "url": "https://cliburn.org/competitions/relive-past-competitions/2022-cliburn-competition/2022-competition-schedule",
+      "publisher": "The Cliburn",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "cliburn-video",
+      "title": "Rachmaninoff concerto performance video",
+      "url": "https://www.youtube.com/watch?v=DPJL488cfRw",
+      "publisher": "The Cliburn",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "medici-final",
+      "title": "2022 Cliburn Finals (III/IV)",
+      "url": "https://www.medici.tv/en/others/van-cliburn-international-piano-competition-xvi-finals-3-4",
+      "publisher": "medici.tv",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "steinway-final",
+      "title": "Final Round Concert 3 webcast",
+      "url": "https://www.youtube.com/watch?v=-HkFcukwa0Q",
+      "publisher": "Steinway & Sons",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "carnegie-debut",
+      "title": "Yunchan Lim, Piano · Carnegie Hall debut",
+      "url": "https://data.carnegiehall.org/events/71691/about",
+      "publisher": "Carnegie Hall Rose Archives",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "bachtrack-debut",
+      "title": "Review of Yunchan Lim’s Carnegie Hall debut",
+      "url": "https://bachtrack.com/review-yunchan-lim-chopin-carnegie-hall-new-york-february-2024",
+      "publisher": "Bachtrack",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "lim-tour",
+      "title": "Yunchan Lim official tour dates",
+      "url": "https://www.yunchanlimofficial.com/tour/",
+      "publisher": "Yunchan Lim Official",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "decca-rach",
+      "title": "Concerto No. 3 · Decca catalogue",
+      "url": "https://www.deccaclassics.com/en/catalogue/products/rachmaninoff-concerto-no-3-yunchan-lim-13981",
+      "publisher": "Decca Classics",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "presto-rach",
+      "title": "Decca 4871023 · CD track listing",
+      "url": "https://www.prestomusic.com/classical/products/9776330--rachmaninoff-piano-concerto-no-3",
+      "publisher": "Presto Music",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "apple-rach",
+      "title": "Concerto recording · Apple Music Classical",
+      "url": "https://classical.music.apple.com/us/recording/sergey-rachmaninov-1873-pp25-1807392843",
+      "publisher": "Apple Music Classical",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "decca-chopin",
+      "title": "Chopin Études · CD track listing",
+      "url": "https://store.deccaclassics.com/collections/yunchan-lim/products/chopin-etudes-cd",
+      "publisher": "Decca Classics",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "decca-date",
+      "title": "Decca catalogue release dates",
+      "url": "https://www.deccaclassics.com/en/artists/yunchan-lim/news/rachmaninoff-no-3-the-landmark-2022-van-cliburn-performance-that-stunned-the-world-276003",
+      "publisher": "Decca Classics",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "argerich-dg",
+      "title": "Celebrating Martha Argerich’s 80th birthday",
+      "url": "https://www.deutschegrammophon.com/en/artists/marthaargerich/news/celebrating-martha-argerichs-80th-birthday-263197",
+      "publisher": "Deutsche Grammophon",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "gould-bio",
+      "title": "About Glenn Gould",
+      "url": "https://glenngould.com/about/",
+      "publisher": "Glenn Gould",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "aristo-bio",
+      "title": "Aristo Sham · 2025 Gold Medalist",
+      "url": "https://cliburn.org/competitions/2025-cliburn-competition/2025-competitors/aristo-sham?page=1",
+      "publisher": "The Cliburn",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "cliburn-quarterfinal",
+      "title": "Yunchan Lim · Quarterfinal Recital",
+      "publisher": "The Cliburn",
+      "url": "https://cliburn.org/cliburn-artists/performance-library/yunchan-lim-quarterfinal-round-recital-bach-scriabin-beethoven",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "cliburn-semifinal",
+      "title": "Yunchan Lim · Semifinal Liszt Recital",
+      "publisher": "The Cliburn",
+      "url": "https://cliburn.org/cliburn-artists/performance-library/yunchan-lim-semifinal-recital-liszt-transcendental-etudes",
+      "accessed_on": "2026-12-30"
+    },
+    {
+      "id": "cliburn-mazeppa",
+      "title": "Yunchan Lim · Mazeppa",
+      "publisher": "The Cliburn",
+      "url": "https://cliburn.org/cliburn-artists/performance-library/yunchan-lim-liszt-12-transcendental-etudes-no-4-mazeppa",
+      "accessed_on": "2026-12-30"
+    }
+  ],
+  "artists": [
+    {
+      "id": "yunchan-lim",
+      "name": "Yunchan Lim",
+      "nationality": "South Korean",
+      "instrument": "Piano",
+      "featured": true,
+      "biography": "Born in Siheung, Yunchan Lim became the youngest gold medalist in the history of the Van Cliburn International Piano Competition in 2022. His final-round Rachmaninoff Third Concerto was later released by Decca Classics.",
+      "source_id": "lim-bio",
+      "website": "https://www.yunchanlimofficial.com/"
+    },
+    {
+      "id": "martha-argerich",
+      "name": "Martha Argerich",
+      "nationality": "Argentine",
+      "instrument": "Piano",
+      "featured": true,
+      "biography": "Martha Argerich’s recorded career spans solo recitals, concertos and chamber music. Her Deutsche Grammophon discography includes Chopin’s First Piano Concerto with Claudio Abbado and the London Symphony Orchestra.",
+      "source_id": "argerich-dg",
+      "website": null
+    },
+    {
+      "id": "glenn-gould",
+      "name": "Glenn Gould",
+      "nationality": "Canadian",
+      "instrument": "Piano",
+      "featured": true,
+      "biography": "Canadian pianist Glenn Gould became internationally known for his interpretation of Bach. He retired from public concerts in 1964 and concentrated on recording and broadcasting.",
+      "source_id": "gould-bio",
+      "website": "https://glenngould.com/"
+    },
+    {
+      "id": "aristo-sham",
+      "name": "Aristo Sham",
+      "nationality": "Hong Kong",
+      "instrument": "Piano",
+      "featured": false,
+      "biography": "Aristo Sham won the gold medal and audience award at the 2025 Van Cliburn International Piano Competition.",
+      "source_id": "aristo-bio",
+      "website": null
+    },
+    {
+      "id": "stephenson",
+      "name": "Clayton Stephenson",
+      "instrument": "Piano",
+      "featured": false,
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "shmukler",
+      "name": "Ilya Shmukler",
+      "instrument": "Piano",
+      "featured": false,
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "alsop",
+      "name": "Marin Alsop",
+      "instrument": "Conducting",
+      "featured": false,
+      "source_id": "cliburn-schedule"
+    }
+  ],
+  "artist_aliases": [
+    {
+      "id": "lim-1",
+      "artist_id": "yunchan-lim",
+      "name": "임윤찬",
+      "language": "ko"
+    },
+    {
+      "id": "lim-2",
+      "artist_id": "yunchan-lim",
+      "name": "Lim Yun-chan",
+      "language": "en"
+    },
+    {
+      "id": "lim-3",
+      "artist_id": "yunchan-lim",
+      "name": "Yun Chan Lim",
+      "language": "en"
+    },
+    {
+      "id": "sham-zh",
+      "artist_id": "aristo-sham",
+      "name": "沈靖韜",
+      "language": "zh"
+    }
+  ],
+  "composers": [
+    {
+      "id": "chopin",
+      "name": "Frédéric Chopin",
+      "aliases": "Fryderyk Chopin",
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "rachmaninoff",
+      "name": "Sergei Rachmaninoff",
+      "aliases": "Sergei Rachmaninov; Sergey Rachmaninov",
+      "source_id": "decca-rach"
+    },
+    {
+      "id": "grieg",
+      "name": "Edvard Grieg",
+      "aliases": null,
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "bach",
+      "name": "Johann Sebastian Bach",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "scriabin",
+      "name": "Alexander Scriabin",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "beethoven",
+      "name": "Ludwig van Beethoven",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "liszt",
+      "name": "Franz Liszt",
+      "source_id": "cliburn-semifinal"
+    }
+  ],
+  "compositions": [
+    {
+      "id": "rach-3",
+      "composer_id": "rachmaninoff",
+      "title": "Piano Concerto No. 3 in D minor",
+      "catalog": "Op. 30",
+      "musical_key": "D minor",
+      "aliases": "Rach 3; Rachmaninoff 3; Rachmaninov 3",
+      "source_id": "decca-rach"
+    },
+    {
+      "id": "grieg-concerto",
+      "composer_id": "grieg",
+      "title": "Piano Concerto in A minor",
+      "catalog": "Op. 16",
+      "musical_key": "A minor",
+      "aliases": null,
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "chopin-new",
+      "composer_id": "chopin",
+      "title": "Trois nouvelles études",
+      "catalog": null,
+      "musical_key": null,
+      "aliases": "Three New Études",
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "chopin-op10",
+      "composer_id": "chopin",
+      "title": "Twelve Études, Op. 10",
+      "catalog": "Op. 10",
+      "musical_key": null,
+      "aliases": null,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "chopin-op25",
+      "composer_id": "chopin",
+      "title": "Twelve Études, Op. 25",
+      "catalog": "Op. 25",
+      "musical_key": null,
+      "aliases": null,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "chopin-nocturne-csharp",
+      "composer_id": "chopin",
+      "title": "Nocturne in C-sharp minor, B. 49",
+      "catalog": "B. 49",
+      "musical_key": "C-sharp minor",
+      "aliases": "Lento con gran espressione",
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "chopin-casta-diva",
+      "composer_id": "chopin",
+      "title": "Casta Diva (after Bellini’s Norma)",
+      "catalog": null,
+      "musical_key": null,
+      "aliases": null,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "chopin-nocturne-op9-2",
+      "composer_id": "chopin",
+      "title": "Nocturne in E-flat major, Op. 9 No. 2",
+      "catalog": "Op. 9 No. 2",
+      "musical_key": "E-flat major",
+      "aliases": null,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "musical-offering",
+      "composer_id": "bach",
+      "title": "The Musical Offering",
+      "catalog": "BWV 1079",
+      "musical_key": null,
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "scriabin-sonata-2",
+      "composer_id": "scriabin",
+      "title": "Piano Sonata No. 2 (Sonata-Fantasy)",
+      "catalog": "Op. 19",
+      "musical_key": "G-sharp minor",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "eroica-variations",
+      "composer_id": "beethoven",
+      "title": "Variations and Fugue (Eroica Variations)",
+      "catalog": "Op. 35",
+      "musical_key": "E-flat major",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "liszt-transcendental",
+      "composer_id": "liszt",
+      "title": "Transcendental Études",
+      "catalog": "S. 139",
+      "musical_key": null,
+      "source_id": "cliburn-semifinal"
+    }
+  ],
+  "composition_titles": [
+    {
+      "id": "chopin-new-en",
+      "composition_id": "chopin-new",
+      "title": "Three New Études",
+      "language": "en"
+    }
+  ],
+  "movements": [
+    {
+      "id": "rach-3-1",
+      "composition_id": "rach-3",
+      "position": 1,
+      "title": "I. Allegro ma non tanto"
+    },
+    {
+      "id": "rach-3-2",
+      "composition_id": "rach-3",
+      "position": 2,
+      "title": "II. Intermezzo. Adagio"
+    },
+    {
+      "id": "rach-3-3",
+      "composition_id": "rach-3",
+      "position": 3,
+      "title": "III. Finale. Alla breve"
+    },
+    {
+      "id": "op10-1",
+      "composition_id": "chopin-op10",
+      "position": 1,
+      "title": "Étude in C major, Op. 10 No. 1"
+    },
+    {
+      "id": "op10-2",
+      "composition_id": "chopin-op10",
+      "position": 2,
+      "title": "Étude in A minor, Op. 10 No. 2"
+    },
+    {
+      "id": "op10-3",
+      "composition_id": "chopin-op10",
+      "position": 3,
+      "title": "Étude in E major, Op. 10 No. 3"
+    },
+    {
+      "id": "op10-4",
+      "composition_id": "chopin-op10",
+      "position": 4,
+      "title": "Étude in C-sharp minor, Op. 10 No. 4"
+    },
+    {
+      "id": "op10-5",
+      "composition_id": "chopin-op10",
+      "position": 5,
+      "title": "Étude in G-flat major, Op. 10 No. 5"
+    },
+    {
+      "id": "op10-6",
+      "composition_id": "chopin-op10",
+      "position": 6,
+      "title": "Étude in E-flat minor, Op. 10 No. 6"
+    },
+    {
+      "id": "op10-7",
+      "composition_id": "chopin-op10",
+      "position": 7,
+      "title": "Étude in C major, Op. 10 No. 7"
+    },
+    {
+      "id": "op10-8",
+      "composition_id": "chopin-op10",
+      "position": 8,
+      "title": "Étude in F major, Op. 10 No. 8"
+    },
+    {
+      "id": "op10-9",
+      "composition_id": "chopin-op10",
+      "position": 9,
+      "title": "Étude in F minor, Op. 10 No. 9"
+    },
+    {
+      "id": "op10-10",
+      "composition_id": "chopin-op10",
+      "position": 10,
+      "title": "Étude in A-flat major, Op. 10 No. 10"
+    },
+    {
+      "id": "op10-11",
+      "composition_id": "chopin-op10",
+      "position": 11,
+      "title": "Étude in E-flat major, Op. 10 No. 11"
+    },
+    {
+      "id": "op10-12",
+      "composition_id": "chopin-op10",
+      "position": 12,
+      "title": "Étude in C minor, Op. 10 No. 12"
+    },
+    {
+      "id": "op25-1",
+      "composition_id": "chopin-op25",
+      "position": 1,
+      "title": "Étude in A-flat major, Op. 25 No. 1"
+    },
+    {
+      "id": "op25-2",
+      "composition_id": "chopin-op25",
+      "position": 2,
+      "title": "Étude in F minor, Op. 25 No. 2"
+    },
+    {
+      "id": "op25-3",
+      "composition_id": "chopin-op25",
+      "position": 3,
+      "title": "Étude in F major, Op. 25 No. 3"
+    },
+    {
+      "id": "op25-4",
+      "composition_id": "chopin-op25",
+      "position": 4,
+      "title": "Étude in A minor, Op. 25 No. 4"
+    },
+    {
+      "id": "op25-5",
+      "composition_id": "chopin-op25",
+      "position": 5,
+      "title": "Étude in E minor, Op. 25 No. 5"
+    },
+    {
+      "id": "op25-6",
+      "composition_id": "chopin-op25",
+      "position": 6,
+      "title": "Étude in G-sharp minor, Op. 25 No. 6"
+    },
+    {
+      "id": "op25-7",
+      "composition_id": "chopin-op25",
+      "position": 7,
+      "title": "Étude in C-sharp minor, Op. 25 No. 7"
+    },
+    {
+      "id": "op25-8",
+      "composition_id": "chopin-op25",
+      "position": 8,
+      "title": "Étude in D-flat major, Op. 25 No. 8"
+    },
+    {
+      "id": "op25-9",
+      "composition_id": "chopin-op25",
+      "position": 9,
+      "title": "Étude in G-flat major, Op. 25 No. 9"
+    },
+    {
+      "id": "op25-10",
+      "composition_id": "chopin-op25",
+      "position": 10,
+      "title": "Étude in B minor, Op. 25 No. 10"
+    },
+    {
+      "id": "op25-11",
+      "composition_id": "chopin-op25",
+      "position": 11,
+      "title": "Étude in A minor, Op. 25 No. 11"
+    },
+    {
+      "id": "op25-12",
+      "composition_id": "chopin-op25",
+      "position": 12,
+      "title": "Étude in C minor, Op. 25 No. 12"
+    },
+    {
+      "id": "ricercar-a-3",
+      "composition_id": "musical-offering",
+      "position": 1,
+      "title": "Ricercar a 3"
+    },
+    {
+      "id": "mazeppa",
+      "composition_id": "liszt-transcendental",
+      "position": 4,
+      "title": "No. 4 · Mazeppa"
+    }
+  ],
+  "venues": [
+    {
+      "id": "carnegie-hall",
+      "name": "Carnegie Hall · Stern Auditorium",
+      "city": "New York",
+      "country": "United States",
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "bass-performance-hall",
+      "name": "Bass Performance Hall",
+      "city": "Fort Worth",
+      "country": "United States",
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "tcu-cliburn",
+      "name": "Van Cliburn Concert Hall at TCU",
+      "city": "Fort Worth",
+      "country": "United States",
+      "source_id": "cliburn-quarterfinal"
+    }
+  ],
+  "orchestras": [
+    {
+      "id": "fwso",
+      "name": "Fort Worth Symphony Orchestra",
+      "source_id": "cliburn-schedule"
+    }
+  ],
+  "concerts": [
+    {
+      "id": "cliburn-quarterfinal",
+      "title": "Yunchan Lim · Cliburn Quarterfinal Recital",
+      "event_date": "2022-06-06",
+      "venue_id": "tcu-cliburn",
+      "source_id": "cliburn-quarterfinal",
+      "program_status": "complete",
+      "status": "documented"
+    },
+    {
+      "id": "cliburn-semifinal",
+      "title": "Yunchan Lim · Cliburn Semifinal Recital",
+      "event_date": "2022-06-10",
+      "venue_id": "bass-performance-hall",
+      "source_id": "cliburn-semifinal",
+      "program_status": "complete",
+      "status": "documented"
+    },
+    {
+      "id": "cliburn-final-2022",
+      "title": "Van Cliburn Competition · Final Round, Concert 3",
+      "event_date": "2022-06-17",
+      "venue_id": "bass-performance-hall",
+      "source_id": "cliburn-schedule",
+      "program_status": "complete",
+      "status": "documented",
+      "notes": "An intermission followed the Grieg concerto."
+    },
+    {
+      "id": "carnegie-debut-2024",
+      "title": "Yunchan Lim · Carnegie Hall debut",
+      "event_date": "2024-02-21",
+      "venue_id": "carnegie-hall",
+      "source_id": "carnegie-debut",
+      "program_status": "complete",
+      "status": "documented",
+      "notes": "An all-Chopin recital. Carnegie Hall lists a Nocturne in C-sharp minor as the first encore. The Bachtrack review gives a different title, so the archive follows Carnegie Hall’s identification and preserves the discrepancy in its sources."
+    },
+    {
+      "id": "carnegie-mozart-2027",
+      "title": "Yunchan Lim · Mozart piano sonatas",
+      "event_date": "2027-03-24",
+      "venue_id": "carnegie-hall",
+      "source_id": "lim-tour",
+      "program_status": "unknown",
+      "status": "scheduled",
+      "notes": null
+    }
+  ],
+  "concert_participants": [
+    {
+      "id": "cliburn-final-2022-stephenson",
+      "concert_id": "cliburn-final-2022",
+      "artist_id": "stephenson",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-final-2022-shmukler",
+      "concert_id": "cliburn-final-2022",
+      "artist_id": "shmukler",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-final-2022-yunchan-lim",
+      "concert_id": "cliburn-final-2022",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-final-2022-alsop",
+      "concert_id": "cliburn-final-2022",
+      "artist_id": "alsop",
+      "role": "Conductor"
+    },
+    {
+      "id": "carnegie-debut-2024-yunchan-lim",
+      "concert_id": "carnegie-debut-2024",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "carnegie-mozart-2027-yunchan-lim",
+      "concert_id": "carnegie-mozart-2027",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-orchestra",
+      "concert_id": "cliburn-final-2022",
+      "orchestra_id": "fwso",
+      "role": "Orchestra"
+    },
+    {
+      "id": "cliburn-quarterfinal",
+      "concert_id": "cliburn-quarterfinal",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-semifinal",
+      "concert_id": "cliburn-semifinal",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    }
+  ],
+  "concert_program_entries": [
+    {
+      "id": "final-1",
+      "concert_id": "cliburn-final-2022",
+      "composition_id": "rach-3",
+      "movement_id": null,
+      "position": 1,
+      "encore": false,
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "final-2",
+      "concert_id": "cliburn-final-2022",
+      "composition_id": "grieg-concerto",
+      "movement_id": null,
+      "position": 2,
+      "encore": false,
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "final-3",
+      "concert_id": "cliburn-final-2022",
+      "composition_id": "rach-3",
+      "movement_id": null,
+      "position": 3,
+      "encore": false,
+      "source_id": "cliburn-schedule"
+    },
+    {
+      "id": "debut-1",
+      "concert_id": "carnegie-debut-2024",
+      "composition_id": "chopin-new",
+      "movement_id": null,
+      "position": 1,
+      "encore": false,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "debut-2",
+      "concert_id": "carnegie-debut-2024",
+      "composition_id": "chopin-op10",
+      "movement_id": null,
+      "position": 2,
+      "encore": false,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "debut-3",
+      "concert_id": "carnegie-debut-2024",
+      "composition_id": "chopin-op25",
+      "movement_id": null,
+      "position": 3,
+      "encore": false,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "debut-4",
+      "concert_id": "carnegie-debut-2024",
+      "composition_id": "chopin-nocturne-csharp",
+      "movement_id": null,
+      "position": 4,
+      "encore": true,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "debut-5",
+      "concert_id": "carnegie-debut-2024",
+      "composition_id": "chopin-casta-diva",
+      "movement_id": null,
+      "position": 5,
+      "encore": true,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "debut-6",
+      "concert_id": "carnegie-debut-2024",
+      "composition_id": "chopin-nocturne-op9-2",
+      "movement_id": null,
+      "position": 6,
+      "encore": true,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "debut-7",
+      "concert_id": "carnegie-debut-2024",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-1",
+      "position": 7,
+      "encore": true,
+      "source_id": "carnegie-debut"
+    },
+    {
+      "id": "cliburn-quarterfinal-1",
+      "concert_id": "cliburn-quarterfinal",
+      "composition_id": "musical-offering",
+      "movement_id": "ricercar-a-3",
+      "position": 1,
+      "encore": false,
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-quarterfinal-2",
+      "concert_id": "cliburn-quarterfinal",
+      "composition_id": "scriabin-sonata-2",
+      "movement_id": null,
+      "position": 2,
+      "encore": false,
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-quarterfinal-3",
+      "concert_id": "cliburn-quarterfinal",
+      "composition_id": "eroica-variations",
+      "movement_id": null,
+      "position": 3,
+      "encore": false,
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-semifinal-1",
+      "concert_id": "cliburn-semifinal",
+      "composition_id": "liszt-transcendental",
+      "movement_id": null,
+      "position": 1,
+      "encore": false,
+      "source_id": "cliburn-semifinal"
+    }
+  ],
+  "performances": [
+    {
+      "id": "final-1",
+      "composition_id": "rach-3",
+      "performed_on": "2022-06-17",
+      "verification": "verified",
+      "source_id": "cliburn-schedule",
+      "program_entry_id": "final-1"
+    },
+    {
+      "id": "final-2",
+      "composition_id": "grieg-concerto",
+      "performed_on": "2022-06-17",
+      "verification": "verified",
+      "source_id": "cliburn-schedule",
+      "program_entry_id": "final-2"
+    },
+    {
+      "id": "final-3",
+      "composition_id": "rach-3",
+      "performed_on": "2022-06-17",
+      "verification": "verified",
+      "source_id": "cliburn-schedule",
+      "program_entry_id": "final-3"
+    },
+    {
+      "id": "debut-1",
+      "composition_id": "chopin-new",
+      "performed_on": "2024-02-21",
+      "verification": "verified",
+      "source_id": "carnegie-debut",
+      "program_entry_id": "debut-1"
+    },
+    {
+      "id": "debut-2",
+      "composition_id": "chopin-op10",
+      "performed_on": "2024-02-21",
+      "verification": "verified",
+      "source_id": "carnegie-debut",
+      "program_entry_id": "debut-2"
+    },
+    {
+      "id": "debut-3",
+      "composition_id": "chopin-op25",
+      "performed_on": "2024-02-21",
+      "verification": "verified",
+      "source_id": "carnegie-debut",
+      "program_entry_id": "debut-3"
+    },
+    {
+      "id": "debut-4",
+      "composition_id": "chopin-nocturne-csharp",
+      "performed_on": "2024-02-21",
+      "verification": "verified",
+      "source_id": "carnegie-debut",
+      "program_entry_id": "debut-4"
+    },
+    {
+      "id": "debut-5",
+      "composition_id": "chopin-casta-diva",
+      "performed_on": "2024-02-21",
+      "verification": "verified",
+      "source_id": "carnegie-debut",
+      "program_entry_id": "debut-5"
+    },
+    {
+      "id": "debut-6",
+      "composition_id": "chopin-nocturne-op9-2",
+      "performed_on": "2024-02-21",
+      "verification": "verified",
+      "source_id": "carnegie-debut",
+      "program_entry_id": "debut-6"
+    },
+    {
+      "id": "debut-7",
+      "composition_id": "chopin-op25",
+      "performed_on": "2024-02-21",
+      "verification": "verified",
+      "source_id": "carnegie-debut",
+      "program_entry_id": "debut-7"
+    },
+    {
+      "id": "studio-op10",
+      "composition_id": "chopin-op10",
+      "performed_on": null,
+      "verification": "verified",
+      "source_id": "decca-chopin",
+      "program_entry_id": null
+    },
+    {
+      "id": "studio-op25",
+      "composition_id": "chopin-op25",
+      "performed_on": null,
+      "verification": "verified",
+      "source_id": "decca-chopin",
+      "program_entry_id": null
+    },
+    {
+      "id": "cliburn-quarterfinal-1",
+      "composition_id": "musical-offering",
+      "program_entry_id": "cliburn-quarterfinal-1",
+      "performed_on": "2022-06-06",
+      "verification": "verified",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-quarterfinal-2",
+      "composition_id": "scriabin-sonata-2",
+      "program_entry_id": "cliburn-quarterfinal-2",
+      "performed_on": "2022-06-06",
+      "verification": "verified",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-quarterfinal-3",
+      "composition_id": "eroica-variations",
+      "program_entry_id": "cliburn-quarterfinal-3",
+      "performed_on": "2022-06-06",
+      "verification": "verified",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-semifinal-1",
+      "composition_id": "liszt-transcendental",
+      "program_entry_id": "cliburn-semifinal-1",
+      "performed_on": "2022-06-10",
+      "verification": "verified",
+      "source_id": "cliburn-semifinal"
+    }
+  ],
+  "performance_artists": [
+    {
+      "id": "final-1-stephenson",
+      "performance_id": "final-1",
+      "artist_id": "stephenson",
+      "role": "Piano"
+    },
+    {
+      "id": "final-1-alsop",
+      "performance_id": "final-1",
+      "artist_id": "alsop",
+      "role": "Conductor"
+    },
+    {
+      "id": "final-2-shmukler",
+      "performance_id": "final-2",
+      "artist_id": "shmukler",
+      "role": "Piano"
+    },
+    {
+      "id": "final-2-alsop",
+      "performance_id": "final-2",
+      "artist_id": "alsop",
+      "role": "Conductor"
+    },
+    {
+      "id": "final-3-yunchan-lim",
+      "performance_id": "final-3",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "final-3-alsop",
+      "performance_id": "final-3",
+      "artist_id": "alsop",
+      "role": "Conductor"
+    },
+    {
+      "id": "debut-1-yunchan-lim",
+      "performance_id": "debut-1",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "debut-2-yunchan-lim",
+      "performance_id": "debut-2",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "debut-3-yunchan-lim",
+      "performance_id": "debut-3",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "debut-4-yunchan-lim",
+      "performance_id": "debut-4",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "debut-5-yunchan-lim",
+      "performance_id": "debut-5",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "debut-6-yunchan-lim",
+      "performance_id": "debut-6",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "debut-7-yunchan-lim",
+      "performance_id": "debut-7",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "studio-op10-yunchan-lim",
+      "performance_id": "studio-op10",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "studio-op25-yunchan-lim",
+      "performance_id": "studio-op25",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-quarterfinal-1",
+      "performance_id": "cliburn-quarterfinal-1",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-quarterfinal-2",
+      "performance_id": "cliburn-quarterfinal-2",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-quarterfinal-3",
+      "performance_id": "cliburn-quarterfinal-3",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "cliburn-semifinal-1",
+      "performance_id": "cliburn-semifinal-1",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    }
+  ],
+  "recordings": [
+    {
+      "id": "cliburn-quarterfinal",
+      "title": "Yunchan Lim · Cliburn Quarterfinal Recital",
+      "concert_id": "cliburn-quarterfinal",
+      "recorded_on": "2022-06-06",
+      "original_platform": "The Cliburn",
+      "setting": "live",
+      "medium": "video",
+      "coverage": "complete",
+      "verification": "verified",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-semifinal",
+      "title": "Yunchan Lim · Cliburn Semifinal Recital",
+      "concert_id": "cliburn-semifinal",
+      "recorded_on": "2022-06-10",
+      "original_platform": "The Cliburn",
+      "setting": "live",
+      "medium": "video",
+      "coverage": "complete",
+      "verification": "verified",
+      "source_id": "cliburn-semifinal"
+    },
+    {
+      "id": "cliburn-mazeppa",
+      "title": "Liszt · Mazeppa (Cliburn semifinal excerpt)",
+      "concert_id": "cliburn-semifinal",
+      "recorded_on": "2022-06-10",
+      "original_platform": "The Cliburn",
+      "setting": "live",
+      "medium": "video",
+      "coverage": "partial",
+      "verification": "verified",
+      "source_id": "cliburn-mazeppa"
+    },
+    {
+      "id": "lim-rach-3-audio",
+      "title": "Rachmaninoff · Piano Concerto No. 3",
+      "concert_id": "cliburn-final-2022",
+      "recorded_on": "2022-06-17",
+      "published_on": "2025-05-16",
+      "setting": "live",
+      "medium": "audio",
+      "source_id": "decca-rach",
+      "coverage": "complete",
+      "verification": "verified",
+      "duration_seconds": 2540,
+      "original_platform": "Decca Classics",
+      "notes": null
+    },
+    {
+      "id": "lim-rach-3-video",
+      "title": "Rachmaninoff · Piano Concerto No. 3 (Cliburn video)",
+      "concert_id": "cliburn-final-2022",
+      "recorded_on": "2022-06-17",
+      "published_on": "2022-06",
+      "setting": "live",
+      "medium": "video",
+      "source_id": "cliburn-video",
+      "coverage": "complete",
+      "verification": "verified",
+      "duration_seconds": null,
+      "original_platform": "The Cliburn on YouTube",
+      "notes": null
+    },
+    {
+      "id": "cliburn-final-webcast",
+      "title": "2022 Cliburn · Final Round Concert 3",
+      "concert_id": "cliburn-final-2022",
+      "recorded_on": "2022-06-17",
+      "published_on": "2022-06-17",
+      "setting": "live",
+      "medium": "video",
+      "source_id": "medici-final",
+      "coverage": "complete",
+      "verification": "verified",
+      "duration_seconds": null,
+      "original_platform": "Competition webcast",
+      "notes": "The documented timestamp refers to the medici.tv edition. Other broadcasts may use different offsets."
+    },
+    {
+      "id": "lim-chopin-etudes",
+      "title": "Chopin · Études, Opp. 10 & 25",
+      "concert_id": null,
+      "recorded_on": null,
+      "published_on": "2024-04-19",
+      "setting": "studio",
+      "medium": "audio",
+      "source_id": "decca-chopin",
+      "coverage": "complete",
+      "verification": "verified",
+      "duration_seconds": null,
+      "original_platform": "Decca Classics",
+      "notes": null
+    }
+  ],
+  "recording_links": [
+    {
+      "id": "cliburn-video",
+      "recording_id": "lim-rach-3-video",
+      "title": "The Cliburn on YouTube",
+      "url": "https://www.youtube.com/watch?v=DPJL488cfRw",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "cliburn-video"
+    },
+    {
+      "id": "webcast-medici",
+      "recording_id": "cliburn-final-webcast",
+      "title": "medici.tv concert archive",
+      "url": "https://www.medici.tv/en/others/van-cliburn-international-piano-competition-xvi-finals-3-4",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "medici-final"
+    },
+    {
+      "id": "webcast-steinway",
+      "recording_id": "cliburn-final-webcast",
+      "title": "Steinway & Sons on YouTube",
+      "url": "https://www.youtube.com/watch?v=-HkFcukwa0Q",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "steinway-final"
+    },
+    {
+      "id": "rach-apple",
+      "recording_id": "lim-rach-3-audio",
+      "title": "Apple Music Classical",
+      "url": "https://classical.music.apple.com/us/recording/sergey-rachmaninov-1873-pp25-1807392843",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "apple-rach"
+    },
+    {
+      "id": "rach-presto",
+      "recording_id": "lim-rach-3-audio",
+      "title": "Presto Music",
+      "url": "https://www.prestomusic.com/classical/products/9776330--rachmaninoff-piano-concerto-no-3",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "presto-rach"
+    },
+    {
+      "id": "cliburn-quarterfinal",
+      "recording_id": "cliburn-quarterfinal",
+      "title": "The Cliburn performance library",
+      "url": "https://cliburn.org/cliburn-artists/performance-library/yunchan-lim-quarterfinal-round-recital-bach-scriabin-beethoven",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-semifinal",
+      "recording_id": "cliburn-semifinal",
+      "title": "The Cliburn performance library",
+      "url": "https://cliburn.org/cliburn-artists/performance-library/yunchan-lim-semifinal-recital-liszt-transcendental-etudes",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "cliburn-semifinal"
+    },
+    {
+      "id": "cliburn-mazeppa",
+      "recording_id": "cliburn-mazeppa",
+      "title": "The Cliburn performance library",
+      "url": "https://cliburn.org/cliburn-artists/performance-library/yunchan-lim-liszt-12-transcendental-etudes-no-4-mazeppa",
+      "availability": "listed",
+      "checked_on": "2026-12-30",
+      "source_id": "cliburn-mazeppa"
+    }
+  ],
+  "recording_segments": [
+    {
+      "id": "studio-op10",
+      "recording_id": "lim-chopin-etudes",
+      "performance_id": "studio-op10"
+    },
+    {
+      "id": "studio-op25",
+      "recording_id": "lim-chopin-etudes",
+      "performance_id": "studio-op25"
+    },
+    {
+      "id": "rach-audio-1",
+      "recording_id": "lim-rach-3-audio",
+      "performance_id": "final-3",
+      "movement_id": "rach-3-1",
+      "start_seconds": 0,
+      "end_seconds": 1019,
+      "source_id": "presto-rach"
+    },
+    {
+      "id": "rach-audio-2",
+      "recording_id": "lim-rach-3-audio",
+      "performance_id": "final-3",
+      "movement_id": "rach-3-2",
+      "start_seconds": 1019,
+      "end_seconds": 1672,
+      "source_id": "presto-rach"
+    },
+    {
+      "id": "rach-audio-3",
+      "recording_id": "lim-rach-3-audio",
+      "performance_id": "final-3",
+      "movement_id": "rach-3-3",
+      "start_seconds": 1672,
+      "end_seconds": 2540,
+      "source_id": "presto-rach"
+    },
+    {
+      "id": "rach-video-start",
+      "recording_id": "lim-rach-3-video",
+      "performance_id": "final-3",
+      "movement_id": "rach-3-1",
+      "start_seconds": 30,
+      "source_id": "cliburn-video"
+    },
+    {
+      "id": "webcast-1",
+      "recording_id": "cliburn-final-webcast",
+      "performance_id": "final-1",
+      "start_seconds": null,
+      "source_id": "medici-final"
+    },
+    {
+      "id": "webcast-2",
+      "recording_id": "cliburn-final-webcast",
+      "performance_id": "final-2",
+      "start_seconds": null,
+      "source_id": "medici-final"
+    },
+    {
+      "id": "webcast-3",
+      "recording_id": "cliburn-final-webcast",
+      "performance_id": "final-3",
+      "start_seconds": 6071,
+      "source_id": "medici-final"
+    },
+    {
+      "id": "cliburn-quarterfinal-1",
+      "recording_id": "cliburn-quarterfinal",
+      "performance_id": "cliburn-quarterfinal-1",
+      "movement_id": "ricercar-a-3",
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-quarterfinal-2",
+      "recording_id": "cliburn-quarterfinal",
+      "performance_id": "cliburn-quarterfinal-2",
+      "movement_id": null,
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-quarterfinal-3",
+      "recording_id": "cliburn-quarterfinal",
+      "performance_id": "cliburn-quarterfinal-3",
+      "movement_id": null,
+      "source_id": "cliburn-quarterfinal"
+    },
+    {
+      "id": "cliburn-semifinal-1",
+      "recording_id": "cliburn-semifinal",
+      "performance_id": "cliburn-semifinal-1",
+      "movement_id": null,
+      "source_id": "cliburn-semifinal"
+    },
+    {
+      "id": "cliburn-mazeppa",
+      "recording_id": "cliburn-mazeppa",
+      "performance_id": "cliburn-semifinal-1",
+      "movement_id": "mazeppa",
+      "source_id": "cliburn-mazeppa"
+    }
+  ],
+  "record_labels": [
+    {
+      "id": "decca",
+      "name": "Decca Classics",
+      "website": "https://www.deccaclassics.com/",
+      "source_id": "decca-rach"
+    }
+  ],
+  "albums": [
+    {
+      "id": "rach-3-decca",
+      "title": "Rachmaninoff: Piano Concerto No. 3",
+      "label_id": "decca",
+      "released_on": "2025-05-16",
+      "purchase_url": "https://shop.cliburn.org/en-kr/products/yunchan-lim-rachmaninoff-concerto-no-3-cd",
+      "streaming_url": "https://classical.music.apple.com/us/recording/sergey-rachmaninov-1873-pp25-1807392843",
+      "source_id": "decca-rach"
+    },
+    {
+      "id": "chopin-etudes-decca",
+      "title": "Chopin Études",
+      "label_id": "decca",
+      "released_on": "2024-04-19",
+      "purchase_url": "https://store.deccaclassics.com/collections/yunchan-lim/products/chopin-etudes-cd",
+      "source_id": "decca-chopin"
+    }
+  ],
+  "album_artists": [
+    {
+      "id": "rach-3-decca",
+      "album_id": "rach-3-decca",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "chopin-etudes-decca",
+      "album_id": "chopin-etudes-decca",
+      "artist_id": "yunchan-lim",
+      "role": "Piano"
+    },
+    {
+      "id": "rach-3-alsop",
+      "album_id": "rach-3-decca",
+      "artist_id": "alsop",
+      "role": "Conductor"
+    }
+  ],
+  "album_tracks": [
+    {
+      "id": "rach-track-1",
+      "album_id": "rach-3-decca",
+      "disc": 1,
+      "position": 1,
+      "title": "I. Allegro ma non tanto",
+      "composition_id": "rach-3",
+      "movement_id": "rach-3-1",
+      "recording_id": "lim-rach-3-audio",
+      "duration_seconds": 1019
+    },
+    {
+      "id": "rach-track-2",
+      "album_id": "rach-3-decca",
+      "disc": 1,
+      "position": 2,
+      "title": "II. Intermezzo. Adagio",
+      "composition_id": "rach-3",
+      "movement_id": "rach-3-2",
+      "recording_id": "lim-rach-3-audio",
+      "duration_seconds": 653
+    },
+    {
+      "id": "rach-track-3",
+      "album_id": "rach-3-decca",
+      "disc": 1,
+      "position": 3,
+      "title": "III. Finale. Alla breve",
+      "composition_id": "rach-3",
+      "movement_id": "rach-3-3",
+      "recording_id": "lim-rach-3-audio",
+      "duration_seconds": 868
+    },
+    {
+      "id": "op10-1",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 1,
+      "title": "Étude in C major, Op. 10 No. 1",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-1",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-2",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 2,
+      "title": "Étude in A minor, Op. 10 No. 2",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-2",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-3",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 3,
+      "title": "Étude in E major, Op. 10 No. 3",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-3",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-4",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 4,
+      "title": "Étude in C-sharp minor, Op. 10 No. 4",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-4",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-5",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 5,
+      "title": "Étude in G-flat major, Op. 10 No. 5",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-5",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-6",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 6,
+      "title": "Étude in E-flat minor, Op. 10 No. 6",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-6",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-7",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 7,
+      "title": "Étude in C major, Op. 10 No. 7",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-7",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-8",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 8,
+      "title": "Étude in F major, Op. 10 No. 8",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-8",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-9",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 9,
+      "title": "Étude in F minor, Op. 10 No. 9",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-9",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-10",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 10,
+      "title": "Étude in A-flat major, Op. 10 No. 10",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-10",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-11",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 11,
+      "title": "Étude in E-flat major, Op. 10 No. 11",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-11",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op10-12",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 12,
+      "title": "Étude in C minor, Op. 10 No. 12",
+      "composition_id": "chopin-op10",
+      "movement_id": "op10-12",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-1",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 13,
+      "title": "Étude in A-flat major, Op. 25 No. 1",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-1",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-2",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 14,
+      "title": "Étude in F minor, Op. 25 No. 2",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-2",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-3",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 15,
+      "title": "Étude in F major, Op. 25 No. 3",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-3",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-4",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 16,
+      "title": "Étude in A minor, Op. 25 No. 4",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-4",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-5",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 17,
+      "title": "Étude in E minor, Op. 25 No. 5",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-5",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-6",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 18,
+      "title": "Étude in G-sharp minor, Op. 25 No. 6",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-6",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-7",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 19,
+      "title": "Étude in C-sharp minor, Op. 25 No. 7",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-7",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-8",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 20,
+      "title": "Étude in D-flat major, Op. 25 No. 8",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-8",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-9",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 21,
+      "title": "Étude in G-flat major, Op. 25 No. 9",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-9",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-10",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 22,
+      "title": "Étude in B minor, Op. 25 No. 10",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-10",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-11",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 23,
+      "title": "Étude in A minor, Op. 25 No. 11",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-11",
+      "recording_id": "lim-chopin-etudes"
+    },
+    {
+      "id": "op25-12",
+      "album_id": "chopin-etudes-decca",
+      "disc": 1,
+      "position": 24,
+      "title": "Étude in C minor, Op. 25 No. 12",
+      "composition_id": "chopin-op25",
+      "movement_id": "op25-12",
+      "recording_id": "lim-chopin-etudes"
+    }
+  ],
+  "verification_records": [
+    {
+      "id": "encores",
+      "entity_table": "concerts",
+      "entity_id": "carnegie-debut-2024",
+      "source_id": "bachtrack-debut",
+      "status": "verified",
+      "notes": "Independent review confirms four encores. Its title for the first encore differs from Carnegie Hall’s archive.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "album-date",
+      "entity_table": "albums",
+      "entity_id": "chopin-etudes-decca",
+      "source_id": "decca-date",
+      "status": "verified",
+      "notes": "Label catalogue confirms the release date.",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "audio-length",
+      "entity_table": "recordings",
+      "entity_id": "lim-rach-3-audio",
+      "source_id": "presto-rach",
+      "status": "verified",
+      "notes": "Track listing supports movement durations and the cumulative offsets for this edition.",
+      "checked_on": "2026-12-30"
+    }
+  ],
+  "import_jobs": []
+}

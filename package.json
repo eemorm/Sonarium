@@ -1,0 +1,42 @@
+{
+  "name": "sonarium",
+  "version": "1.0.0",
+  "description": "A classical performance and recording archive",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "db:init": "node --env-file-if-exists=.env.local --import tsx scripts/setup-db.ts"
+  },
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.1",
+    "@fontsource-variable/source-serif-4": "^6.0.3",
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "lucide-react": "^1.97.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.18",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
